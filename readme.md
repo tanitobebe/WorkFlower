@@ -1,4 +1,4 @@
-# Workflow Maker ETL - Advanced Edition
+# WorkFlower - Workflow Maker ETL - Advanced Edition
 
 Sistema avanzato per la creazione e l'esecuzione di workflow ETL (Extract, Transform, Load) con interfaccia grafica e componenti generiche.
 
